@@ -1,0 +1,28 @@
+ufw-rule-selection { display: block; min-width: 0; }
+.ufw-rule-comment { white-space: pre-wrap; overflow-wrap: anywhere; }
+.ufw-rule-comment + details { margin-top: .25em; }
+#ufw-bulk-delete { margin-bottom: .5em; }
+#ufw-bulk-delete [data-select-group][hidden] { display: none !important; }
+ufw-rules-layout { display: block; min-width: 0; max-width: 100%; }
+ufw-rules-layout .ufw-rules-scroll { max-width: 100%; overflow-x: auto; }
+ufw-rules-layout th { position: relative; }
+ufw-rules-layout[data-ready] th { padding-right: 20px !important; }
+ufw-rules-layout table[data-sized] { table-layout: fixed; min-width: 0; max-width: none; }
+ufw-rules-layout table[data-sized] :is(th, td, code, summary) { white-space: normal; overflow-wrap: anywhere; }
+ufw-rules-layout table[data-sized] :is(input, button, label) { box-sizing: border-box; max-width: 100%; }
+ufw-rules-layout table[data-sized] button { white-space: normal; }
+ufw-rules-layout .ufw-rules-grip {
+    position: absolute; top: 0; right: 0; bottom: 0; width: 15px;
+    cursor: col-resize; touch-action: none; user-select: none;
+    display: grid; place-items: center; color: inherit;
+}
+ufw-rules-layout .ufw-rules-grip::after {
+    content: ""; height: 65%; min-height: 12px; width: 3px;
+    border-left: 1px solid currentColor; border-right: 1px solid currentColor;
+    opacity: .65;
+}
+ufw-rules-layout .ufw-rules-grip:is(:hover, :focus-visible)::after { opacity: 1; }
+ufw-rules-layout .ufw-rules-grip:focus-visible { outline: 2px solid currentColor; outline-offset: -2px; }
+ufw-rules-layout[data-dragging] { user-select: none; cursor: col-resize; }
+ufw-rules-layout .ufw-rules-reset { margin-bottom: .5em; }
+ufw-rules-layout .ufw-rules-reset[hidden] { display: none !important; }

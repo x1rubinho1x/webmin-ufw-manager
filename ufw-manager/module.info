@@ -1,0 +1,4 @@
+desc=UFW Firewall
+category=net
+os_support=*-linux
+version=1.4.0
